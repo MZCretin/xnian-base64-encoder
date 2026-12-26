@@ -1,0 +1,12 @@
+{
+  "reset": "Reset",
+  "error": "Check the input and try again.",
+  "source": "Input",
+  "result": "Result",
+  "copy": "Copy",
+  "copied": "Copied",
+  "actionMode": "Mode",
+  "encode": "Encode",
+  "decode": "Decode",
+  "hint": "Choose encode or decode before pasting. Use standard Base64 and UTF-8 text, up to 50000 input characters."
+}
